@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive</title>
+    <style>
+         body{
+            border: 2px solid red;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+        .img-container{
+            display: flex;
+        }
+        .img-container div{
+            max-width: 70%;
+        }
+        .img2{
+            width: 50%;
+        }
+        @media  screen and (max-width:500px) {
+           .img-container{
+            flex-direction: column;
+           }
+        }
+    </style>
+</head>
+<body>
+    <h1>Responsive</h1>
+    <div class="container">
+        <div class="img-container">
+            <div class="img">
+                <img src="asset/pizza.png" alt="">
+             </div>
+            <div class="img">
+                <img class="img2" src="img/img.jpg" alt="">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

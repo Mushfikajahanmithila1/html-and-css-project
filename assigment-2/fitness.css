@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.inter-font{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+
+.dancing-script-font{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+/* shared-style */
+.display-flex{
+  display: flex;
+}
+.color-white{
+  color: #ffffff;
+}
+.bg-color{
+  background-color: black;
+}
+.btn-primary{
+  background-color: #E6533C; 
+    color: white;
+    padding: 16px 40px; 
+    border-radius: 46px; 
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer; 
+    display: inline-block; 
+}
+/* header-style */
+header{
+  background-image: linear-gradient(to bottom, black, rgb(109, 106, 106));
+  /* background-color: rgba(17, 17, 17, 1) rgba(119, 119, 119, 0); */
+  max-width: 1440px;
+}
+.align{
+  justify-content: space-around;
+  align-items: center;
+}
+.color{
+   background-color: #E6533C; 
+    color: white;
+    padding: 8px 20px; 
+    border-radius: 46px; 
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer; 
+    display: inline-block; 
+    /* margin: 10px;  */
+}
+.btn{
+  background-color: rgb(34, 34, 34);
+  border: 1px solid white;
+    color: white;
+    padding: 16px 40px; 
+    border-radius: 46px; 
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer; 
+    display: inline-block; 
+    margin-left: 14px;
+}
+.fitness-title{
+  color: #E6533C;
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+/* section-style */
+.fitness{
+  justify-content: space-around;
+}
+.fitness-heading{
+  color: #ffffff;
+  text-align: center;
+  font-size: 4.8rem;
+}
+.fitness-description{
+  text-align: center;
+}
+.fitness-img{
+  max-width: 100%;
+}
+.free{
+  width: 193px;
+  height: 98px;
+  border: 2px solid white;
+  border-radius: 12px;
+  background-color: #696666;
+  position: relative;
+  top: -360px;
+  left: -150px;
+  cursor: pointer;
+}
+.free-title{
+  font-size: 2.4rem;
+  font-weight: 900;
+}
+.free-description{
+  font-size: 13px;
+  font-weight: 400;
+}
+.video{
+  width: 206px;
+  height: 96px;
+  border: 2px solid white;
+  border-radius: 12px;
+  background-color: #696666;
+   align-items: center;
+  justify-content: space-around;
+  position: relative;
+  bottom: 110px;
+  right: 130px;
+  cursor: pointer;
+}
+.video-div{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #E6533C;
+}
+.video-title{
+  font-size: 2.4rem;
+  font-weight: 900;
+  text-align: center;
+}
+.video-description{
+   font-size: 13px;
+  font-weight: 400;
+  text-align: center;
+}
+/* navbar-style */
+.links{
+  gap: 47px;
+  align-items: center;
+  border-radius: 39px;
+  border: 0.25px dotted #ffffff;
+  padding: 4px 4px;
+  gap: 47px;
+}
+.navbar li{
+  list-style: none;
+}
+.navbar a{
+  text-decoration: none;
+  color: #ffffff;
+}
+/* main-style */
+/* change-style */
+.moves{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-left: 70px;
+}
+.chane{
+  margin: 40px;
+  max-width: 100%;
+}
+.change{
+  max-width: 1044px;
+}
+.change-title{
+  font-size: 3rem;
+  font-weight: 900;
+  text-align: center;
+}
+.change-description{
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+}
+.img{
+  max-width: 100%;
+  border-radius: 50%;
+}
+.img-title{
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+.img-description{
+  text-align: center;
+}
+/* run-style */
+.run{
+  max-width: 1060px;
+  justify-content: space-around;
+  align-items: center;
+  gap: 165px;
+  background-color: rgb(51, 50, 50);
+  margin-left: 50px;
+  padding: 54px;
+  border-radius: 18px;
+}
+.run-title{
+  font-size: 3rem;
+  font-weight: 900;
+}
+.run-img{
+  max-width: 100%;
+  border-radius: 18px;
+}
+/* challenge part */
+.challenges{
+  background-color: rgb(51, 50, 50);
+}
+.challeng-title{
+  font-size: 3rem;
+  font-weight: 900;
+  text-align: center;
+} 
+.challeng-description{
+  text-align: center;
+}
+.bmi-title{
+  font-size: 1.50rem;
+  font-weight: 900;
+}
+table{
+  border-collapse: collapse;
+}
+th, td{
+  border: 1px solid rgb(66, 66, 66);
+  margin: 175px;
+  padding: 15px 17px;
+}
+.challenges input, select{
+  border-radius: 5px;
+}
+.calculate-title{
+  font-size: 1.50rem;
+  font-weight: 900;
+}
+.flex{
+  justify-content: space-around;
+  align-items: center;
+}
+.gap input, select{
+  background-color: #696666;
+  color: white;
+  padding: 13px 183px 13px 20px;
+  gap: 10px;
+}
+::placeholder{
+  color: white;
+}
+/* footer-style */
+
+
+@media screen and (max-width: 576px) {
+  .fitness{
+    display: grid;
+  }
+  .align {
+    display: grid;
+  }
+  .join{
+    display: flex;
+    justify-content: space-between;
+  }
+  .free{
+    top: -700;
+    left: 200px;
+  }
+  .video{
+    top: -255px;
+    right: 40px;
+  }
+  .moves{
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+  .img-title{
+    text-align: justify;
+   margin: 0 auto;
+  }
+  .img-description{
+    margin: 0 auto;
+  }
+  .img{
+    margin: 40px 53px;
+  }
+  .run{
+    display: grid;
+  }
+}

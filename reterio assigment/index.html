@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renterio</title>
+    <!-- daisy ui -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<!-- fonts -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+<style>
+    .manrope-fonts{
+        font-family: "Manrope", sans-serif;
+    }
+</style>
+</head>
+<body class="manrope-fonts">
+    <!-- header section -->
+     <header class="max-w-7xl">
+   <section>
+    <nav>
+            <div class="navbar-">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>Item 1</a></li>
+        <li>
+          <a>Parent</a>
+          <ul class="p-2">
+            <li><a>Submenu 1</a></li>
+            <li><a>Submenu 2</a></li>
+          </ul>
+        </li>
+        <li><a>Item 3</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl">daisyUI</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a>Item 1</a></li>
+      <li>
+        <details>
+          <summary>Parent</summary>
+          <ul class="p-2 bg-base-100 w-40 z-1">
+            <li><a>Submenu 1</a></li>
+            <li><a>Submenu 2</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a>Item 3</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+   <button class="btn">
+     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 rounded-full">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+</svg></button>
+<button class="btn"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 rounded-full">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+</svg></button>
+  </div>
+</div>
+    </nav>
+   </section>
+   <section>
+   <div class="gird px-50 mx-auto">
+     <!-- img -->
+      <div class="mx-auto block">
+        <img src="assets/banner.png" alt="">
+      </div>
+      <!-- text -->
+       <div class="text-center">
+        <h2 class="font-extrabold text-6xl">A barn house of this design has a striking appearance</h2>
+        <p>The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, 
+          sleek metal accents, and large windows that flood the space with natural light.</p>
+       </div>
+       <button class="btn bg-[#ABEF5F] rounded-full mx-auto">View Details<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" class="size-6 bg-[#437707] rounded-full">
+  <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+</svg>
+</button>
+   </div>
+   </section>
+     </header>
+
+     <!-- main section -->
+      <main>
+        <!-- about us section -->
+        <section class="bg-linear-to-t from-gray-50 to-white-500 max-w-5xl mb-24">
+          <div>
+            <img src="assets/Vector.png" alt="">
+          </div>
+          <br>
+          <div>
+            <button class="btn rounded-full relative left-20">About us</button>
+          </div>
+          <div class="gird gird-cols-1 lg:grid-cols-2">
+            <!-- text section -->
+             <div>
+              <h4 class="font-bold text-4xl">We design thoughtful, <br> liveable spaces</h4>
+              <p>The barn house captivates with its blend of rustic charm and <br>
+modern sophistication, featuring weathered wood, sleek metal accents.</p>
+<br>
+             <div class="my-5">
+               <!-- card 1 -->
+               <div class="flex drop-shadow-xl border border-1 border-white gap-x-5">
+                <!-- img -->
+                 <div>
+                  <img src="assets/commercial.png" alt="">
+                 </div>
+                 <!-- text -->
+                 <div>
+                   <h2 class="font-extrabold text-xl text-gray-600">Commercial</h2>
+                  <p>The barn house captivates with its blend <br> of rustic charm and modern.</p>
+                 </div>
+               </div>
+             </div>
+               <!-- card 2 -->
+               <div class="flex drop-shadow-xl border border-1 border-white gap-x-5">
+                <!-- img -->
+                 <div>
+                  <img src="assets/residential.png" alt="">
+                 </div>
+                 <!-- text -->
+                 <div>
+                   <h2 class="font-extrabold text-xl text-gray-600">Commercial</h2>
+                  <p>The barn house captivates with its blend <br> of rustic charm and modern.</p>
+                 </div>
+               </div>
+             </div>
+             </div>
+             <!-- img section -->
+              <div>
+                <img src="assets/Rectangle.png" alt="">
+              </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- footer section -->
+       <footer></footer>
+</body>
+</html>

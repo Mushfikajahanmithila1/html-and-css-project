@@ -1,0 +1,171 @@
+.work-sans-font{
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* sheare style */
+/* sheare style */
+
+
+.display-flex{
+    display: flex;
+}
+
+/* dark-2 */
+.text-gray{
+    color: #424242;
+}
+
+/* dark-3 */
+.text-lightgray{
+    color: #727272;
+}
+
+.bg-light{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+.btn-primary{
+    background-color: #FF900E;
+    color: white;
+    padding: 16px 19px;
+    font-size: 1.15rem;
+    border-radius: 8px;
+    border: none;
+}
+
+.main{
+    max-width:1120px;
+    margin: 0 auto;
+}
+
+/* header styles */
+/* header styles */
+
+.brand{
+    font-weight: 700px;
+    font-size:2.5rem;
+}
+
+
+
+/* .nav-links{
+    
+
+} */
+
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.nav-item{
+    list-style: none;
+    margin-right: 30px;
+}
+
+.nav-link{
+    text-decoration: none;
+    font-weight: 500 ;
+    
+}
+
+.navbar, .banner{
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* banner related styles */
+.banner-content{
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: center;
+    margin: 0 50px 50px;
+}
+
+.banner-title{
+    font-weight: 700px;
+    font-size: 3.5rem;
+
+}
+
+.banner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.banner img{
+    /* max-width:1120px; */
+    width: 100%;
+}
+
+/* main section */
+/* team related styles */
+main > section{
+    margin-top: 130px;
+}
+
+.teams{
+    padding: 0 30px;
+    align-items: center;
+    gap: 30px;
+}
+
+.team-img-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.our-features{
+    max-width: 430px;
+}
+
+.feature-title{
+    font-size: 2.3rem;
+
+}
+
+#quick-list{
+    
+    font-weight: 500px;
+    /* border: 1px solid saddlebrown; */
+
+}
+
+#of-our{
+    font-weight: 700px;
+    /* border: 1px solid saddlebrown; */
+}
+
+#features{
+    /* border: 1px solid saddlebrown; */
+    font-weight: 800px;
+    color: #FF900E;
+}
+
+
+
+/* responsive media query nav */
+@media screen and (max-width: 576px) {
+    .navbar,
+     .nav-links,
+     .teams
+     
+     {
+        flex-direction: column;
+
+        .team-img-container{
+            grid-template-columns: repeat(1, 1fr);
+        }
+
+        .our-features{
+            text-align: center;
+        }
+    }
+    
+}
+
